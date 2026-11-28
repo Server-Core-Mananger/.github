@@ -1,16 +1,13 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Server-Core-Mananger/.github/main/profile/assets/icon.png" width="88" alt="Server Core Manager">
-
-# Server Core Manager
-
-**让带图形界面的程序，在 Windows Server Core 上真正跑起来。**
-
-<a href="https://server-core-mananger.github.io/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-server--core--mananger.github.io-2ea043?style=flat-square" alt="官网"></a>
-<a href="https://github.com/Server-Core-Mananger/Server-core-manager/releases"><img src="https://img.shields.io/github/v/release/Server-Core-Mananger/Server-core-manager?label=release&style=flat-square&color=2ea043" alt="release"></a>
-<img src="https://img.shields.io/badge/platform-Windows%20Server%202008%20R2%2B-0078d4?style=flat-square" alt="platform">
-<a href="https://github.com/Server-Core-Mananger/Server-core-manager/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Server-Core-Mananger/Server-core-manager?style=flat-square" alt="license"></a>
-
+  <img src="https://raw.githubusercontent.com/Server-Core-Mananger/.github/main/profile/assets/icon.png" width="88" alt="Server Core Manager">
+  <h1>Server Core Manager</h1>
+  <p><strong>让带图形界面的程序，在 Windows Server Core 上真正跑起来。</strong></p>
+  <p>
+    <a href="https://server-core-mananger.github.io/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-server--core--mananger.github.io-2ea043?style=flat-square" alt="官网"></a>
+    <a href="https://github.com/Server-Core-Mananger/Server-core-manager/releases"><img src="https://img.shields.io/github/v/release/Server-Core-Mananger/Server-core-manager?label=release&style=flat-square&color=2ea043" alt="release"></a>
+    <img src="https://img.shields.io/badge/platform-Windows%20Server%202008%20R2%2B-0078d4?style=flat-square" alt="platform">
+    <a href="https://github.com/Server-Core-Mananger/Server-core-manager/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Server-Core-Mananger/Server-core-manager?style=flat-square" alt="license"></a>
+  </p>
 </div>
 
 ---
